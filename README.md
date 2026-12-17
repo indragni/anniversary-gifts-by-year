@@ -1,6 +1,6 @@
 # Wedding anniversary gifts by year: seven lists side by side
 
-Paper for year 1, silver for 25, gold for 50. Past those, the lists disagree, and most websites show only one of them without saying which. This table keeps seven dated lists, from 1899 to 2016, in separate columns, so you can see which source says what.
+Paper for year 1, silver for 25, gold for 50. In other years the lists often disagree, or name nothing at all. This table keeps seven dated lists, from 1899 to 2016, in separate columns, so you can see which source says what.
 
 **File:** `anniversary-gifts-by-year.csv` (60 anniversary years, UTF-8). A blank cell means that source names nothing for that year.
 
