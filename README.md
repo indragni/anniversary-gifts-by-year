@@ -67,11 +67,43 @@ with open("anniversary-gifts-by-year.csv", encoding="utf-8") as f:
             print(row["year"], "US:", us, "| UK:", uk)
 ```
 
+## French names (added 18 December 2026)
+
+`french-wedding-anniversary-names.csv` lists the French name for every year from 1 to 75, compared across 11 French-language sources from France, Belgium and Québec.
+
+Findings:
+
+- The French lists agree for most of years 1 to 50. 16 of the 75 years have a second name in at least one source.
+- Éphéméride du jour mixes in names from the English-language list: papier (paper) at 1, ivoire at 14, rubis at 40, saphir at 45.
+- Real splits start after 50: merisier or cerisier (53), zibeline or sable (54), buis or lapis-lazuli (56), vison or olivier (59), platane or sycomore (61).
+- Belgian communes hold receptions at 50, 60, 65 and 70 years. For 65 years, one commune report says palissandre (Vaux-sur-Sûre) and another says brillant (Villers-la-Ville).
+- Which to use: the `name_fr` column is the name most sources give. Use `other_names_fr` when a family or region uses another name.
+
+Columns: `year`, `name_fr`, `other_names_fr` (names given by fewer sources), `sources_naming_it` (count), `source_keys`.
+
+French sources:
+
+- `abcsalles`: [Du coton à l’eau, 100 anniversaires de mariage à se souhaiter pour célébrer l’amour - ABC Salles](https://www.abcsalles.com/guide/mariage/liste-anniversaires-mariage) (FR, fetched 2026-12-11)
+- `aleteia`: [Le guide ultime des anniversaires de mariage, de 1 à 100 ans !](https://fr.aleteia.org/2024/02/14/noces-dor-de-saphir-ou-de-coton-le-guide-ultime-des-anniversaires-de-mariage/) (FR, fetched 2026-12-11)
+- `bridebook-fr`: [Anniversaire de mariage : Guide complet, du calendrier des anniversaires aux idées cadeaux - Bridebook | Conseils | Bridebook](https://bridebook.com/fr/article/anniversaire-de-mariage-guide-complet-du-calendrier-des-anniversaires-aux-idees-cadeaux) (FR, fetched 2026-12-11)
+- `ephemeride`: [Anniversaire de mariage : liste des noces par année - Ephéméride Du Jour](https://www.ephemeridedujour.com/anniversaire-mariage-liste-noces/) (FR, fetched 2026-12-11)
+- `larousse`: [Définitions : noce - Dictionnaire de français Larousse](https://www.larousse.fr/dictionnaires/francais/noce/54730) (FR, fetched 2026-12-11)
+- `lasoeurdelamariee`: [Quelles noces pour un anniversaire de mariage ? – La Sœur de la Mariée](https://www.lasoeurdelamariee.com/quelles-noces-pour-un-anniversaire-de-mariage/) (FR, fetched 2026-12-11)
+- `lavenir-vaux`: [Des noces de palissandre aux noces d'or, 475 années de mariages et 10 couples honorés à Vaux-sur-Sûre - L'Avenir](https://www.lavenir.net/regions/luxembourg/vaux-sur-sure/2026/05/23/des-noces-de-palissandre-aux-noces-dor-475-annees-de-mariages-et-10-couples-honores-a-vaux-sur-sure-27ZFNKSDBNATTKTNS6BC7JUVFY/) (BE, fetched 2026-12-11)
+- `lavenir-villers`: [Quinze couples à l'honneur à Villers-la-Ville : un de platine, d'autres en diamant et en or  - L'Avenir](https://www.lavenir.net/regions/brabantwallon/villers-la-ville/2026/04/27/quinze-couples-a-lhonneur-a-villers-la-ville-un-de-platine-dautres-en-diamant-et-en-or-QQ2PW57HBNEL5J6I5BODNFDY6M/) (BE, fetched 2026-12-11)
+- `mariage-fr`: [Anniversaire de mariage - Noce de mariage](https://www.mariage.fr/organisation-mariage/anniversaire-mariage.php) (FR, fetched 2026-12-11)
+- `noovomoi`: [Cadeaux de noces: des idées symboliques pour chaque étape](https://www.noovomoi.ca/vivre/famille/cadeaux-noces-idees-symboliques.html) (CA, fetched 2026-12-11)
+- `wikipedia-fr`: [Anniversaire de mariage, Wikipédia (texte de l’article, version du 11 décembre 2026)](https://fr.wikipedia.org/wiki/Anniversaire_de_mariage) (FR, fetched 2026-12-11)
+
+A readable French list with every source and disagreement: [Noces de mariage : liste, noms et signification](https://anniversarygiftsbyyear.net/fr/).
+
+Limits: no French town hall page listing the years was found, and two sites that block scripts (mariages.net, Le Robert) were left out.
+
 ## Limits
 
 - The Pears column is second-hand. It records what Wikipedia reported on 22 November 2026, and the original book was not checked.
 - The gemstone column follows GIA and answers a different question from the gift columns.
-- The table covers US and UK lists only.
+- The main table covers US and UK lists only. French names are in their own file.
 
 ## Citation and licence
 
