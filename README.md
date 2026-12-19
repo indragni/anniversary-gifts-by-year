@@ -104,6 +104,7 @@ Limits: no French town hall page listing the years was found, and two sites that
 - The Pears column is second-hand. It records what Wikipedia reported on 22 November 2026, and the original book was not checked.
 - The gemstone column follows GIA and answers a different question from the gift columns.
 - The main table covers US and UK lists only. French names are in their own file.
+- Year 14 lists ivory (Chicago Public Library 2000, Debrett's 2012). Trade in real ivory is restricted under the UK Ivory Act 2018 and US federal rules (50 CFR 17.40(e)), read 20 December 2026. The table keeps the published name; the [14th anniversary page](https://anniversarygiftsbyyear.net/14th-anniversary-gifts/) suggests ivory-coloured gifts instead.
 
 ## Citation and licence
 
