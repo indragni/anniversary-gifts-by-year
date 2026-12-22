@@ -99,11 +99,44 @@ A readable French list with every source and disagreement: [Noces de mariage : l
 
 Limits: no French town hall page listing the years was found, and two sites that block scripts (mariages.net, Le Robert) were left out.
 
+## Spanish names (added 23 December 2026)
+
+`spanish-wedding-anniversary-names.csv` lists the Spanish name for 59 anniversary years between 1 and 75, compared across 14 Spanish-language sources from Spain, Mexico, Colombia and Argentina.
+
+Findings:
+
+- Year 10 is the main dispute. 9 sources say aluminio and 2 (Anatole, Bodalia) say estaño. 6 lists put estaño at 33.
+- Platinum is year 65 in all 6 Spanish-language lists that name it. The UK and French lists put platinum at 70, where 5 Spanish-language lists say titanio.
+- Azteca Jalisco (Mexico) differs from the majority at 7 (cobre, not lana) and 12 (hilo, not seda).
+- No source names 56 to 59, 61 to 64, 66 to 69 or 71 to 74. Those years are left out, not filled with invented names.
+- Which to use: `name_es` is the name most sources give. `notes_es` holds every disagreement, with its source in square brackets.
+
+Columns: `year`, `name_es`, `notes_es`, `sources_naming_it` (count), `source_keys`.
+
+Spanish sources (fetched 2026-12-11):
+
+- `alianzasexclusivas`: [Nombres de cada aniversario de boda - Alianzas Exclusivas](https://alianzasexclusivas.com/nombres-de-cada-aniversario-de-boda/) (ES)
+- `anatole`: [Nombres de los aniversarios de boda: lista completa del año 1 al 100 | Guía de Bodas Anatole](https://anatole.wedding/es/boda/aniversarios/nombres-aniversarios/) (ES)
+- `ayto-elda`: [El Ayuntamiento de Elda rendirá homenaje un año más a las parejas de la ciudad que celebran sus Bodas de Oro | Excmo. Ayuntamiento de Elda](https://www.elda.es/el-ayuntamiento-de-elda-rendira-homenaje-un-ano-mas-a-las-parejas-de-la-ciudad-que-celebran-sus-bodas-de-oro/) (ES)
+- `aztecajalisco`: [El significado de los aniversarios de boda y cuándo celebrarlos – Azteca Jalisco](https://www.aztecajalisco.com/arte-y-cultura/significado-aniversarios-bodas) (MX)
+- `bodalia`: [Aniversarios de boda por años: nombres y qué regalar | Bodalia](https://bodalia.es/revista/vida-en-pareja/aniversarios-de-boda-nombres-por-anos) (ES)
+- `colombia-com`: [Aniversarios de boda y su significado](https://www.colombia.com/vida-y-estilo/pareja/aniversarios-de-boda-y-su-significado-217887) (CO)
+- `concepto`: [Aniversario de bodas - Cuáles son, lista, origen, historia y tipos](https://concepto.de/aniversario-de-bodas/) (AR)
+- `milenio`: [Cuáles son las bodas de porcelana - Grupo Milenio](https://amp.milenio.com/estilo/cuales-son-las-bodas-de-porcelana) (MX)
+- `officialpress`: [Nombres aniversario de boda por año](https://officialpress.es/nombres-aniversario-de-boda-por-ano/) (ES)
+- `quien`: [¿Es tu aniversario? Te decimos qué regalar según su significado](https://www.quien.com/estilo-de-vida/2022/06/13/es-tu-aniversario-te-decimos-que-regalar-segun-su-significado) (MX)
+- `rae-dle`: [boda | Definición | Diccionario de la lengua española | RAE - ASALE](https://dle.rae.es/boda) (ES)
+- `rae-estudiante`: [boda | Diccionario del estudiante | RAE](https://www.rae.es/diccionario-estudiante/boda) (ES)
+- `unotv`: [Aniversarios de bodas: Nombre y significado de cada una - UnoTV](https://www.unotv.com/estilo-de-vida/aniversarios-de-bodas-nombre-y-significado-de-cada-una/) (MX)
+- `wikipedia-es`: [Aniversario de bodas - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/Aniversario_de_bodas) (ES)
+
+A readable Spanish list with every source: [Aniversarios de bodas: nombres por años y su significado](https://anniversarygiftsbyyear.net/es/).
+
 ## Limits
 
 - The Pears column is second-hand. It records what Wikipedia reported on 22 November 2026, and the original book was not checked.
 - The gemstone column follows GIA and answers a different question from the gift columns.
-- The main table covers US and UK lists only. French names are in their own file.
+- The main table covers US and UK lists only. French and Spanish names are in their own files.
 - Year 14 lists ivory (Chicago Public Library 2000, Debrett's 2012). Trade in real ivory is restricted under the UK Ivory Act 2018 and US federal rules (50 CFR 17.40(e)), read 20 December 2026. The table keeps the published name; the [14th anniversary page](https://anniversarygiftsbyyear.net/14th-anniversary-gifts/) suggests ivory-coloured gifts instead.
 
 ## Citation and licence
